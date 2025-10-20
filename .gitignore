@@ -1,0 +1,15 @@
+
+ Ignore build output
+bin/
+obj/
+
+# Ignore user-specific settings
+*.user
+*.suo
+*.vs
+
+# Ignore temporary files
+*.log
+*.tmp
+.ipynb_checkpoints/
+
